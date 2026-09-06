@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-ollama
+langchain-text-splitters
+youtube-transcript-api
+chromadb
+langchain-chroma
